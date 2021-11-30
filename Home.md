@@ -29,7 +29,11 @@ step 5.1:###  python manage.py runserver
 
 step 6 : create templates folder (html pages ) 
 
-step 7: 
+step 7: template mapping 
+
+step 7.1 : GOTO  settings.py --> TEMPLATES --> DIR
+metions your templates folder name 
+'DIRS': [os.path.join(BASE_DIR,'yourtemplatefoldername')],
 
 
 
