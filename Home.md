@@ -1,7 +1,33 @@
 Welcome to the django2021 wiki!
 
-
 step 1  : pip install django
 
 step 2 : pip install django-admin
+
+step 3 : django-admin startproject MyDjangoProject
+
+step 4: Goto setting.py change your database connection details ( if you want to connect to database)
+
+`DATABASES = {`
+    `'default': {`
+        `'ENGINE': 'django.db.backends.postgresql_psycopg2',`
+        `'NAME': 'test',`
+        `'USER': 'postgres',`
+        `'PASSWORD': 'root',`
+        `'HOST': 'localhost',`
+        `'PORT': '5432',`
+    `}`
+`}`
+
+step 5 : python manage.py startapp myapp 
+
+step 6 : create templates folder (html pages ) 
+
+step 7: 
+
+
+
+
+
+
 
