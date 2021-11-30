@@ -1,3 +1,4 @@
+<body bgcolor=blue>
 Welcome to the django2021 wiki!
 
 <hr>
@@ -50,4 +51,4 @@ metions your templates folder name
 
 
 
-
+<body>
