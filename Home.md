@@ -19,7 +19,13 @@ step 4: Goto setting.py change your database connection details ( if you want to
     `}`
 `}`
 
-step 5 : python manage.py startapp myapp 
+step 5 :###  python manage.py startapp myapp 
+
+
+step 5.1:###  python manage.py runserver
+
+**check your server should be up (http://127.0.0.1:8000) **
+
 
 step 6 : create templates folder (html pages ) 
 
