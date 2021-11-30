@@ -1,8 +1,10 @@
 Welcome to the django2021 wiki!
 
 step 1  : pip install django
+<hr>
 
 step 2 : pip install django-admin
+<hr>
 
 step 3 : django-admin startproject MyDjangoProject
 
