@@ -1,5 +1,6 @@
 Welcome to the django2021 wiki!
 
+<hr>
 step 1  : pip install django
 <hr>
 
@@ -8,6 +9,7 @@ step 2 : pip install django-admin
 
 step 3 : django-admin startproject MyDjangoProject
 
+<hr>
 step 4: Goto setting.py change your database connection details ( if you want to connect to database)
 
 `DATABASES = {`
@@ -21,6 +23,7 @@ step 4: Goto setting.py change your database connection details ( if you want to
     `}`
 `}`
 
+<hr>
 step 5 :###  python manage.py startapp myapp 
 
 
@@ -29,17 +32,20 @@ step 5.1:###  python manage.py runserver
 
 **check your server should be up (http://127.0.0.1:8000) **
 
+<hr>
 step 6 : Bind your app to Project in setting.py in INSTALLED_APPS section
 
+<hr>
 step 7: create templates folder (html pages ) 
 
+<hr>
 step 8: template mapping 
 
 step 8.1 : GOTO  settings.py --> TEMPLATES --> DIR
 metions your templates folder name 
 'DIRS': [os.path.join(BASE_DIR,'yourtemplatefoldername')],
 
-
+<hr>
 
 
 
