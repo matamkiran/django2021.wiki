@@ -48,7 +48,22 @@ metions your templates folder name
 
 <hr>
 
+step 9: Create Model in models.py
 
+`# Create your models here.`
+<br>
+`class EmployeeDetails(models.Model):`
+    
+    `name=models.TextField()`
+    `gender=models.TextField(default='M')`
+    `address=models.TextField(default='India')`
 
+<hr>
+step 10: Register with admin 
 
+`from myapp.models import EmployeeDetails`
+
+`admin.site.register(EmployeeDetails)`
+
+<hr>
 <body>
