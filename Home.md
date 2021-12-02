@@ -66,4 +66,9 @@ step 10: Register with admin
 `admin.site.register(EmployeeDetails)`
 
 <hr>
+**step 11: make migration of the model**
+python manage.py makemigrations
+<hr>
+**step 12 : migrate model to database**
+python manage.py migrate 
 <body>
